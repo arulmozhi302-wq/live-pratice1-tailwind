@@ -4,21 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tailwind Practice</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="./output.css" rel="stylesheet">
 </head>
-<body>
-    <nav>
-        <div class="bg-pink-400 text-black font-medium p-6 flex">
-            <div class="left flex-1">
-                <img src="Logo.png">
+<body class="bg-gray-100 min-h-screen">
+
+    <!-- Nav section -->
+    <nav class="bg-pink-400 text-black font-medium flex item-center justify-between p-6 sticky top-0 z-10">
+        <div class="flex item-center gap-2">
+            <img class="w-30 h-5" src="Logo.png"> 
+            <h1>Website</h1>
+        </div>
+        <div class="flex gap-6 md:flex hidden">
+            <a class="no-underline text-lg" href="#home">Home</a> 
+            <a class="no-underline text-lg" href="#features">Features</a> 
+            <a class="no-underline text-lg" href="#pricing">Pricing</a> 
+            <a class="no-underline text-lg" href="#contact">Contact</a> 
+        </div>            
+    </nav>
+
+    <!-- Header Section -->
+     <section class="flex flex-col bg-pink-300 p-20 text-black justify-center item-center text-center ">
+        <h1 class="text-5xl font-bold mb-4">Welcome to My Website</h1>
+        <p class="text-lg leading-[2] p-10">I am a professional and enthusiastic programmer in my daily life. I am a quick learner with a self-learning attitude. I love to learn and explore new technologies and am passionate about problem-solving. I love almost all the stacks of web application development and love to make the web more open to the world. My core skill is based on JavaScript and I love to do most of the things using JavaScript. I am available for any kind of job opportunity that suits my skills and interests.</p>
+        <button class="rounded-full bg-black py-3 px-3 text-white w-3xs mx-auto hover:bg-white hover:text-black">Start</button>
+    </section>
+
+    <!-- Card section -->
+     <section class="bg-pink-200 p-40 justify-center items-center">
+
+        <div class="flex justify-center gap-10 content-center">
+            <div class="flex-1 border-1 border-solid rounded-lg">
+                <img src="https://www.guvi.in/assets/Baq-GG32-data-science.webp">
+                <h3 class="text-center text-2xl font-bold p-3">Master Data Science</h3>
+                <p class="p-3">The sitemap is dynamically generated and was including non-canonical URLs such as tracking parameters, trailing slashes, and redirected pages.</p>
             </div>
-            <div class="right flex-1 content-end text-right">
-                <a class="p-5 no-underline text-lg" href="#home">Home</a> 
-                <a class="p-5 no-underline text-lg" href="#features">Features</a> 
-                <a class="p-5 no-underline text-lg" href="#pricing">Pricing</a> 
-                <a class="p-5 no-underline text-lg" href="#contact">Contact</a> 
+            <div class="flex-1 border-1 border-solid rounded-lg">
+                <img src="https://www.guvi.in/assets/DtJkssym-intel-aiml.webp">
+                <h3 class="text-center text-2xl font-bold p-3">IITM Pravartak </h3>
+                <p class="p-3">The sitemap is dynamically generated and was including non-canonical URLs such as tracking parameters, trailing slashes, and redirected pages.</p>
+            </div>
+            <div class="flex-1 border-1 border-solid rounded-lg"> 
+                <img src="https://www.guvi.in/assets/CfuG95cO-ui-ux-design.webp">
+                <h3 class="text-center text-2xl font-bold p-3">Data Science Course</h3>
+                <p class="p-3">The sitemap is dynamically generated and was including non-canonical URLs such as tracking parameters, trailing slashes, and redirected pages.</p>
             </div>
         </div>
-    </nav>
+     </section>
+
+<!-- card section -->
+      <section class="bg-pink-100 p-10 justify-center items-center">
+        <div class="flex justify-center gap-10 content-center">
+            <div class="flex-1 border-1 border-solid rounded-lg">
+                <p>“On the Windows talking painted posture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”
+Mike Taylor Lahore, Pakistan</p>
+            </div>
+            <div class="flex-1 border-1 border-solid rounded-lg">
+                <p>“On the Windows talking painted posture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”
+Mike Taylor Lahore, Pakistan</p>
+            </div>
+        </div>        
+    </section>    
+
+
 </body>
 </html>
